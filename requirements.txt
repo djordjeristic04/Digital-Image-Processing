@@ -1,0 +1,6 @@
+numpy
+scipy
+scikit-image>=0.20
+matplotlib
+imageio
+jupyter
